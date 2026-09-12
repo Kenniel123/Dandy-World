@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://vss.pandauth.com/virtual/file/510d7a1b1bc0423c"))()
+loadstring(game:HttpGet("https://flowauth.net/v1/loaders/086e67545f36d684e38211e051eb2e3a.lua"))()
